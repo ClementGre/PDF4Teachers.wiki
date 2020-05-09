@@ -33,13 +33,13 @@ Exemple d’arborescence de dossiers :
 
 Dossier_DS_du groupe_G1
 
-\t -> Truc.Machin (sous-dossier qui contient les photos de la copie de Truc Machin)
+   -> Truc.Machin (sous-dossier qui contient les photos de la copie de Truc Machin)
 
-\t-> Choupinette.Bidule (sous-dossier qui contient les photos de la copie de Choupinette Bidule)
+   -> Choupinette.Bidule (sous-dossier qui contient les photos de la copie de Choupinette Bidule)
 
-\t-> ….
+   -> ….
 
-\t-> ….
+   -> ….
 
 Sous Windows, je propose de copier ce script dans le dossier C:\Windows, pour qu'il soit dans le PATH (chemin de recherche des exécutables), ou bien dans un dossier perso mais il faut alors modifier le PATH système, voir [ce tuto](https://github.com/themsou/PDF4Teachers/wiki/Génération-d'une-copie-PDF-à-partir-de-plusieurs-fichiers-PDF). Sous OSX et Linux, pour qu'il soit dans le PATH, placez le dans /usr/local/bin par exemple. Personnellement, je préfère me créer dans mon dossier perso un dossier scripts et modifier mon PATH en éditant le fichier caché .bash_profile, en y ajoutant la ligne:
 export PATH=$PATH:~/scripts
