@@ -13,6 +13,7 @@ Utilisation des scripts :
 - se déplacer dans le dossier contenant les fichiers pdf à traiter (par exemple ici dans une clé USB E:\copies\bidule_chouette) avec la commande cd :
 
   > E:
+  
   > cd copies\bidule_chouette
 
 - fusionner les pdf en lançant le script :
