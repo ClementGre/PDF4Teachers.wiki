@@ -1,0 +1,23 @@
+Lorsque nous recevons une copie sous la forme de PDF scannés page par page, il est nécessaire de les fusionner pour corriger cette copie avec PDF4Teachers.
+Peut-être PDF4Teachers inclura un jour cette fonctionnalité, mais en attendant, je propose une solution très efficace pour générer un PDF depuis un dossier contenant les fichiers PDF de la copie : pour windows ceci requiert l'installation de Ghostscript. Pour les infos d'installation, voir le sujet Génération de copies PDF à partir d'images.
+
+**Windows**
+Vérification de l'installation de Ghostscript :
+Il est nécessaire de combiner l'utilisation de 2 fichiers scripts .bat pour réaliser cette tâche avec Ghostscript.
+Lancer un terminal de commande windows (cmd), et avec la commande path vérifier que le chemin de Ghostscript y apparait (normalement C:\program files\gs\gs9.xx\bin ). Si ce n'est pas le cas, il est utile d'aller modifier la variable d'environnement PATH de windows dans Panneau de configuration -> système -> paramètres systèmes avancés -> variables d'environnement. Sélectionner path, cliquer sur modifier, puis nouveau et saisir le chemin de Ghostscript. L'autre possibilité est de modifier les scripts fournis ci-dessous en remplaçant gswin64c par l'ensemble du chemin (en ce moment "c:\program files\gs\gs9.52\bin\gswin64c")
+
+Utilisation des scripts :
+- placer les scripts dans un dossier faisant partie des chemins de la variable d'environnement path (par exemple un sous-dossier scripts dans le dossier perso, mais il faut alors ajouter ce chemin dans path comme ci-dessus)
+- ouvrir un terminal de commande windows (cmd)
+- se déplacer dans le dossier contenant les fichiers pdf à traiter (par exemple ici dans une clé USB E:\copies\bidule_chouette) avec la commande cd :
+  > E:
+  > cd copies\bidule_chouette
+- fusionner les pdf en lançant le script :
+  > mergePDF.bat
+la copie se nomme merged.pdf. Elle contient 1 page blanche au début, ceci est lié au fonctionnement du script et aux contraintes de Ghostscript.
+
+**linux**
+Ghostscript devrait déjà être installé, il ne doit pas y avoir de problème de chemin.
+
+**MacOSX**
+
