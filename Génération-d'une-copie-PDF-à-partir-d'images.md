@@ -49,4 +49,4 @@ Bonne génération automatisée de PDFs !
 script windows : [img2pdf_lot.bat](https://github.com/themsou/PDF4Teachers/blob/master/scripts/img2pdf_lot.bat)
 script windows pour des images png : [png2pdf.bat](https://github.com/themsou/PDF4Teachers/blob/master/scripts/png2pdf_lot.bat)
 
-script Linux / OSX : [img2pdf_lot.sh](https://github.com/themsou/PDF4Teachers/blob/master/scripts/img2pdf_lot.sh)
+script Linux / OSX : A venir...
