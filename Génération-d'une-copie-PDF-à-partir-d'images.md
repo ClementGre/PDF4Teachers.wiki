@@ -15,12 +15,15 @@ https://sourceforge.net/projects/imagemagick/files/im7-exes/ImageMagick-7.0.7-25
 
 ImageMagick s'utilise en ligne de commande :
 windows : ouvrir un terminal de commande (cmd), aller dans le dossier des images avec la commande cd, puis par exemple :
-> magick .jpg -resize "2000000@>" test.pdf
+> magick .jp*g -resize "2000000@>" test.pdf
+
+ou pour des images png :
+> magick .png -resize "2000000@>" test.pdf
 
 Ceci a pour effet de génèrer un PDF nommé test.pdf, à partir de toutes les images .jpg ou .jpeg contenues dans le dossier, après avoir réduit les images à la taille 2Mpixels (si elles sont plus grandes). Elles sont insérées dans l’ordre alphabétique de leur nom. On peut remplacer .jpg par .png au autre selon le format des images reçues.
 
 Linux et OSX : ouvrir un terminal de commande, aller dans le dossier des images avec la commande cd, puis par exemple :
-> convert *.jpg -resize 2000000@> test.pdf
+> convert *.jp*g -resize "2000000@>" test.pdf
 
 sous Linux et OSX on peut remplacer *.jpg par *.pdf si on a reçu des scan page par page au format PDF mais ImageMagick n'étant pas conçu à la base pour prendre du PDF en entrée, ceci a tendance à générer un PDF visuellement un peu dégradé. Il vaut donc mieux réaliser ceci avec Ghostscript ou scripter Aperçu, sur [ce tuto](https://github.com/themsou/PDF4Teachers/wiki/Génération-d'une-copie-PDF-à-partir-de-plusieurs-fichiers-PDF) qui fonctionne aussi pour Windows.
 
@@ -38,5 +41,7 @@ export PATH=$PATH:~/scripts
 
 Bonne génération automatisée de PDFs !
 
-script windows : img2pdf_lot.txt, à renommer en img2pdf_lot.bat :
-img2pdf_lot.txt
+script windows : [img2pdf_lot.bat](https://github.com/themsou/PDF4Teachers/blob/master/scripts/img2pdf_lot.bat)
+script windows pour des images png : [png2pdf.bat](https://github.com/themsou/PDF4Teachers/blob/master/scripts/png2pdf_lot.bat)
+
+script Linux / OSX : [img2pdf_lot.sh](https://github.com/themsou/PDF4Teachers/blob/master/scripts/img2pdf_lot.sh)
