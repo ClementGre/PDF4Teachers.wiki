@@ -18,7 +18,7 @@ Utilisation des scripts :
 
 - fusionner les pdf en lançant le script :
 
-  > mergePDF.bat
+  > mergePDF
 
 la copie se nomme _merged.pdf_. Elle contient 1 page blanche au début, ceci est lié au fonctionnement du script et aux contraintes de Ghostscript.
 
@@ -36,3 +36,9 @@ lancer le script interactif :
 
 
 Bonne correction de copies PDF !
+
+Script Windows : [mergePDF.bat](https://github.com/themsou/PDF4Teachers/blob/master/scripts/mergePDF.bat)
+
+Script MacOSX : [mergePDF.sh](https://github.com/themsou/PDF4Teachers/blob/master/scripts/mergePDF.sh)
+
+Script Linux : A venir...
