@@ -1,5 +1,5 @@
 Lorsque nous recevons une copie sous la forme de PDF scannés page par page, il est nécessaire de les fusionner pour corriger cette copie avec PDF4Teachers.
-Peut-être PDF4Teachers inclura un jour cette fonctionnalité, mais en attendant, je propose une solution très efficace pour générer un PDF depuis un dossier contenant les fichiers PDF de la copie : pour windows ceci requiert l'installation de Ghostscript. Pour les infos d'installation, voir le sujet Génération de copies PDF à partir d'images.
+Peut-être PDF4Teachers inclura un jour cette fonctionnalité, mais en attendant, je propose une solution très efficace pour générer un PDF depuis un dossier contenant les fichiers PDF de la copie : pour windows ceci requiert l'installation de Ghostscript. Pour les infos d'installation, voir le sujet [Génération d'une copie PDF à partir d'images](https://github.com/themsou/PDF4Teachers/wiki/Génération-d'une-copie-PDF-à-partir-d'images).
 
 **Windows**
 
@@ -11,18 +11,22 @@ Utilisation des scripts :
 - placer les scripts dans un dossier faisant partie des chemins de la variable d'environnement path (par exemple un sous-dossier scripts dans le dossier perso, mais il faut alors ajouter ce chemin dans path comme ci-dessus)
 - ouvrir un terminal de commande windows (cmd)
 - se déplacer dans le dossier contenant les fichiers pdf à traiter (par exemple ici dans une clé USB E:\copies\bidule_chouette) avec la commande cd :
+
   > E:
   > cd copies\bidule_chouette
+
 - fusionner les pdf en lançant le script :
+
   > mergePDF.bat
-la copie se nomme merged.pdf. Elle contient 1 page blanche au début, ceci est lié au fonctionnement du script et aux contraintes de Ghostscript.
+
+la copie se nomme _merged.pdf_. Elle contient 1 page blanche au début, ceci est lié au fonctionnement du script et aux contraintes de Ghostscript.
 
 **linux**
 Ghostscript devrait déjà être installé, il ne doit pas y avoir de problème de chemin.
 
 **MacOSX**
 Aperçu contient des scripts qui font très bien ça, inutile d'utiliser Ghostscript. Ci-dessous un script qui appelle les fonctionnalités de Aperçu. Placer le script (renommer l'extension .txt en .sh) dans un dossier inclus dans la variable d'environnement $PATH. Dans /usr/local/bin par exemple. Personnellement, je préfère me créer dans mon dossier perso un dossier scripts et modifier mon PATH en éditant le fichier caché .bash_profile, en y ajoutant la ligne:
-export PATH=$PATH:~/scripts
+  > export PATH=$PATH:~/scripts
 
 Utilisation :
 Lancer un terminal de commande, naviguer dans le dossier contenant les fichiers à fusionner avec la commande cd.
