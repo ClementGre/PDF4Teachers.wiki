@@ -15,10 +15,10 @@ https://sourceforge.net/projects/imagemagick/files/im7-exes/ImageMagick-7.0.7-25
 
 ImageMagick s'utilise en ligne de commande :
 windows : ouvrir un terminal de commande (cmd), aller dans le dossier des images avec la commande cd, puis par exemple :
-> magick .jp*g -resize "2000000@>" test.pdf
+> magick *.jp*g -resize "2000000@>" test.pdf
 
 ou pour des images png :
-> magick .png -resize "2000000@>" test.pdf
+> magick *.png -resize "2000000@>" test.pdf
 
 Ceci a pour effet de génèrer un PDF nommé test.pdf, à partir de toutes les images .jpg ou .jpeg contenues dans le dossier, après avoir réduit les images à la taille 2Mpixels (si elles sont plus grandes). Elles sont insérées dans l’ordre alphabétique de leur nom. On peut remplacer .jpg par .png au autre selon le format des images reçues.
 
