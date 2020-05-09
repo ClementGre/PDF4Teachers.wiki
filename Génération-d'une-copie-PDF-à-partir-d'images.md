@@ -30,10 +30,15 @@ sous Linux et OSX on peut remplacer *.jpg par *.pdf si on a reçu des scan page 
 Je joins ici un script que j'ai écrit pour traiter un lot de sous dossiers, en fabriquant un pdf du nom de chaque sous-dossier. Il faut prendre soin de nommer intelligemment les sous-dossiers d’images (par exemple prénom.nom), et après c’est du velours 👍.
 
 Exemple d’arborescence de dossiers :
+
 Dossier_DS_du groupe_G1
+
 -> Truc.Machin (sous-dossier qui contient les photos de la copie de Truc Machin)
+
 -> Choupinette.Bidule (sous-dossier qui contient les photos de la copie de Choupinette Bidule)
+
 -> ….
+
 -> ….
 
 Sous Windows, je propose de copier ce script dans le dossier C:\Windows, pour qu'il soit dans le PATH (chemin de recherche des exécutables), ou bien dans un dossier perso mais il faut alors modifier le PATH système, voir [ce tuto](https://github.com/themsou/PDF4Teachers/wiki/Génération-d'une-copie-PDF-à-partir-de-plusieurs-fichiers-PDF). Sous OSX et Linux, pour qu'il soit dans le PATH, placez le dans /usr/local/bin par exemple. Personnellement, je préfère me créer dans mon dossier perso un dossier scripts et modifier mon PATH en éditant le fichier caché .bash_profile, en y ajoutant la ligne:
