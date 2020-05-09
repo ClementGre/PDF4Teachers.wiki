@@ -2,6 +2,7 @@ Lorsque nous recevons une copie sous la forme de PDF scannés page par page, il 
 Peut-être PDF4Teachers inclura un jour cette fonctionnalité, mais en attendant, je propose une solution très efficace pour générer un PDF depuis un dossier contenant les fichiers PDF de la copie : pour windows ceci requiert l'installation de Ghostscript. Pour les infos d'installation, voir le sujet Génération de copies PDF à partir d'images.
 
 **Windows**
+
 Vérification de l'installation de Ghostscript :
 Il est nécessaire de combiner l'utilisation de 2 fichiers scripts .bat pour réaliser cette tâche avec Ghostscript.
 Lancer un terminal de commande windows (cmd), et avec la commande path vérifier que le chemin de Ghostscript y apparait (normalement C:\program files\gs\gs9.xx\bin ). Si ce n'est pas le cas, il est utile d'aller modifier la variable d'environnement PATH de windows dans Panneau de configuration -> système -> paramètres systèmes avancés -> variables d'environnement. Sélectionner path, cliquer sur modifier, puis nouveau et saisir le chemin de Ghostscript. L'autre possibilité est de modifier les scripts fournis ci-dessous en remplaçant gswin64c par l'ensemble du chemin (en ce moment "c:\program files\gs\gs9.52\bin\gswin64c")
@@ -20,4 +21,13 @@ la copie se nomme merged.pdf. Elle contient 1 page blanche au début, ceci est l
 Ghostscript devrait déjà être installé, il ne doit pas y avoir de problème de chemin.
 
 **MacOSX**
+Aperçu contient des scripts qui font très bien ça, inutile d'utiliser Ghostscript. Ci-dessous un script qui appelle les fonctionnalités de Aperçu. Placer le script (renommer l'extension .txt en .sh) dans un dossier inclus dans la variable d'environnement $PATH. Dans /usr/local/bin par exemple. Personnellement, je préfère me créer dans mon dossier perso un dossier scripts et modifier mon PATH en éditant le fichier caché .bash_profile, en y ajoutant la ligne:
+export PATH=$PATH:~/scripts
 
+Utilisation :
+Lancer un terminal de commande, naviguer dans le dossier contenant les fichiers à fusionner avec la commande cd.
+lancer le script interactif :
+  > mergePDF
+
+
+Bonne correction de copies PDF !
