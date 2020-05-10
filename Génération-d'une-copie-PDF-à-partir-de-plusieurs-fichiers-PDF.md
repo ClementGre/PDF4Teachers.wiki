@@ -36,6 +36,7 @@ Aperçu contient des scripts qui font très bien ça, inutile d'utiliser Ghostsc
 
 En général il faut ajouter les droits d'exécution au script. Dans le terminal, aller avec la commande cd dans le dossier où se trouve le script (chez moi ~/scripts), puis ajouter les droits avec chmod :
   > cd ~/scripts
+
   > chmod a+x mergePDF.sh
 
 Utilisation :
