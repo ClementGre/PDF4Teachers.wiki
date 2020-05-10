@@ -28,7 +28,7 @@ Utilisation des scripts :
 la copie se nomme _merged.pdf_. Elle contient 1 page blanche au début, ceci est lié au fonctionnement du double script et aux contraintes de Ghostscript.
 
 **linux**
-Ghostscript devrait déjà être installé, il ne doit pas y avoir de problème de chemin.
+Ghostscript devrait déjà être installé, il ne doit pas y avoir de problème de chemin. Placer le script dans un dossier faisant partie du chemin des exécutables (le vérifier dans un terminal avec la commande _echo $PATH_)
 
 **MacOSX**
 Aperçu contient des scripts qui font très bien ça, inutile d'utiliser Ghostscript. Ci-dessous un script qui appelle ces fonctionnalités scriptables de Aperçu. Placer le script (renommer l'extension .txt en .sh) dans un dossier inclus dans la variable d'environnement $PATH. Dans _/usr/local/bin_ par exemple. Personnellement, je préfère me créer dans mon dossier perso un dossier _scripts_ et modifier mon PATH en éditant le fichier caché _.bash_profile_, en y ajoutant la ligne:
@@ -51,4 +51,5 @@ Script Windows (les 2 scripts sont nécessaires (mais on n'appelle que le premie
 
 Script MacOSX : [mergePDF.sh](https://raw.githubusercontent.com/themsou/PDF4Teachers/master/scripts/mergePDF.sh)
 
-Script Linux : A venir...
+Script Linux : [mergePDF_gs.sh](https://raw.githubusercontent.com/themsou/PDF4Teachers/master/scripts/mergePDF_gs.sh)
+
