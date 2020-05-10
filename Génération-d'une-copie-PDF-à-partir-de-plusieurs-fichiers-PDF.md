@@ -7,7 +7,7 @@ Vérification de l'installation de Ghostscript :
 Lancer un terminal de commande windows (cmd), et taper la commande _path_ : 
   > path
 
-vérifier que le chemin de Ghostscript y apparait (normalement C:\program files\gs\gs9.xx\bin ). Comme ce n'est en général pas le cas, il faut aller modifier la variable d'environnement PATH de windows dans Panneau de configuration -> système -> paramètres systèmes avancés -> variables d'environnement. Dans la fenêtre du bas _Variables Système_ sélectionner _path_, cliquer sur _modifier_, puis _nouveau_ et saisir le chemin de Ghostscript. L'autre possibilité est de modifier le script fourni ci-dessous en remplaçant gswin64c par l'ensemble du chemin (en ce moment "c:\program files\gs\gs9.52\bin\gswin64c")
+vérifier que le chemin de Ghostscript y apparait (pour version 9.52: _C:\program files\gs\gs9.52\bin_ ). Comme ce n'est en général pas le cas, il faut aller modifier la variable d'environnement PATH de windows dans Panneau de configuration -> système -> paramètres systèmes avancés -> variables d'environnement. Dans la fenêtre du bas _Variables Système_ sélectionner _path_, cliquer sur _modifier_, puis _nouveau_ et saisir le chemin de Ghostscript. L'autre possibilité est de modifier le script fourni ci-dessous en remplaçant gswin64c par l'ensemble du chemin (en ce moment "c:\program files\gs\gs9.52\bin\gswin64c")
 
 Utilisation du script :
 - placer le script impérativement dans un dossier faisant partie des chemins de la variable d'environnement path (par exemple un sous-dossier scripts dans le dossier perso, mais il faut alors ajouter ce chemin dans path comme ci-dessus)
@@ -20,7 +20,7 @@ Utilisation du script :
 
 - fusionner les pdf en lançant le script (avec en paramètre le nom du fichier à créer) :
 
-  > mergePDF nom_du_fichier.pdf
+  > mergePDF nom_du_fichier_à_créer.pdf
 
 **MacOSX**
 Aperçu contient des scripts qui font très bien ça, inutile d'utiliser Ghostscript. Ci-dessous un script qui appelle ces fonctionnalités scriptables de Aperçu. Placer le script (renommer l'extension .txt en .sh) dans un dossier inclus dans la variable d'environnement $PATH. Dans _/usr/local/bin_ par exemple. Personnellement, je préfère me créer dans mon dossier perso un dossier _scripts_ et modifier mon PATH en éditant le fichier caché _.bash_profile_, en y ajoutant la ligne:
