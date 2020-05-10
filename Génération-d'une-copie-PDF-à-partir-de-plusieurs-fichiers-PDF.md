@@ -36,6 +36,7 @@ Utilisation :
 Lancer un terminal de commande, naviguer dans le dossier contenant les fichiers à fusionner avec la commande cd.
 lancer le script interactif qui demandera le nom du fichier pdf à créer :
   > mergePDF_gs
+
 **MacOSX**
 
 On peut utiliser le même script que Linux (ci-dessous), à condition d'installer Ghostscript (voir tuto [Génération d'une copie PDF à partir d'images](https://github.com/themsou/PDF4Teachers/wiki/Génération-d'une-copie-PDF-à-partir-d'images) )
@@ -45,7 +46,7 @@ Mais Aperçu contient des scripts qui font ça aussi, sans avoir besoin d'instal
 
 En général il faut ajouter les droits d'exécution au script. Voir procédure ci-dessus dans Linux.
 
-Bonne correction de copies PDF !
+**Bonne correction de copies PDF !**
 
 Script Windows : [mergePDF.bat](https://raw.githubusercontent.com/themsou/PDF4Teachers/master/scripts/mergePDF.bat) 
 
