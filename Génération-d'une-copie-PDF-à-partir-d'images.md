@@ -3,10 +3,12 @@ Peut-être PDF4Teachers inclura un jour cette fonctionnalité, mais en attendant
 
 Linux : à adapter en fonction de votre packager :
 > sudo apt-get install imagemagick
+
 Je crois que Ghostscript est installé par défaut.
 
 OSX : à installer à travers brew
 > brew install imagemagick
+
 > brew install ghostscript
 
 Windows 64 bits , télécharger et installer avec les options par défaut :
