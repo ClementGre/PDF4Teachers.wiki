@@ -16,7 +16,8 @@ https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs952/gs
 https://sourceforge.net/projects/imagemagick/files/im7-exes/ImageMagick-7.0.7-25-Q8-x64-static.exe/download
 
 ImageMagick s'utilise en ligne de commande :
-windows : ouvrir un terminal de commande (cmd), aller dans le dossier des images avec la commande cd, puis par exemple :
+
+**windows :** ouvrir un terminal de commande (cmd), aller dans le dossier des images avec la commande cd, puis par exemple :
 > magick \*.jp\*g -resize "2000000@>" test.pdf
 
 ou pour des images png :
@@ -24,7 +25,7 @@ ou pour des images png :
 
 Ceci a pour effet de génèrer un PDF nommé test.pdf, à partir de toutes les images .jpg ou .jpeg contenues dans le dossier, après avoir réduit les images à la taille 2Mpixels (si elles sont plus grandes). Elles sont insérées dans l’ordre alphabétique de leur nom. On peut remplacer .jpg par .png au autre selon le format des images reçues.
 
-Linux et OSX : ouvrir un terminal de commande, aller dans le dossier des images avec la commande cd, puis par exemple :
+**Linux et OSX :** ouvrir un terminal de commande, aller dans le dossier des images avec la commande cd, puis par exemple :
 > convert \*.jp\*g -resize "2000000@>" test.pdf
 
 sous Linux et OSX on peut remplacer *.jpg par *.pdf si on a reçu des scan page par page au format PDF mais ImageMagick n'étant pas conçu à la base pour prendre du PDF en entrée, ceci a tendance à générer un PDF visuellement un peu dégradé. Il vaut donc mieux réaliser ceci avec Ghostscript ou scripter Aperçu, sur [ce tuto](https://github.com/themsou/PDF4Teachers/wiki/Génération-d'une-copie-PDF-à-partir-de-plusieurs-fichiers-PDF) qui fonctionne aussi pour Windows.
