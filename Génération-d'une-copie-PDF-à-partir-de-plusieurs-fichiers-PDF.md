@@ -23,6 +23,7 @@ Utilisation du script :
   > mergePDF nom_du_fichier_à_créer.pdf
 
 **MacOSX**
+
 Aperçu contient des scripts qui font très bien ça, inutile d'utiliser Ghostscript. Ci-dessous un script qui appelle ces fonctionnalités scriptables de Aperçu. Placer le script (renommer l'extension .txt en .sh) dans un dossier inclus dans la variable d'environnement $PATH. Dans _/usr/local/bin_ par exemple. Personnellement, je préfère me créer dans mon dossier perso un dossier _scripts_ et modifier mon PATH en éditant le fichier caché _.bash_profile_, en y ajoutant la ligne:
   > export PATH=$PATH:~/scripts
 
@@ -33,10 +34,11 @@ En général il faut ajouter les droits d'exécution au script. Dans le terminal
 
 Utilisation :
 Lancer un terminal de commande, naviguer dans le dossier contenant les fichiers à fusionner avec la commande cd.
-lancer le script interactif :
+lancer le script interactif qui demandera le nom du fichier pdf à créer :
   > mergePDF
 
 **linux**
+
 Ghostscript devrait déjà être installé, il ne doit pas y avoir de problème de chemin. Placer le script dans un dossier faisant partie du chemin des exécutables comme _~/bin/_ (le vérifier dans un terminal avec la commande _echo $PATH_)
 
 En général il faut ajouter les droits d'exécution au script. Voir procédure ci-dessus dans MacOSX.
