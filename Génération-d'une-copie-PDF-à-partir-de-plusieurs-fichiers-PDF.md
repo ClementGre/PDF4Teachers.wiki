@@ -49,11 +49,13 @@ Mais Aperçu contient des scripts qui font ça aussi, sans avoir besoin d'instal
 
 En général il faut ajouter les droits d'exécution au script. Voir procédure ci-dessus dans Linux.
 
+--------------
 **Bonne correction de copies PDF !**
 
 Script Windows : [mergePDF.bat](https://raw.githubusercontent.com/themsou/PDF4Teachers/master/scripts/mergePDF.bat) 
 
-Script MacOSX : [mergePDF.sh](https://raw.githubusercontent.com/themsou/PDF4Teachers/master/scripts/mergePDF.sh)
+Script Linux & MacOSX : [mergePDF_gs.sh](https://raw.githubusercontent.com/themsou/PDF4Teachers/master/scripts/mergePDF_gs.sh)
 
-Script Linux : [mergePDF_gs.sh](https://raw.githubusercontent.com/themsou/PDF4Teachers/master/scripts/mergePDF_gs.sh)
+Script MacOSX basé sur Aperçu : [mergePDF.sh](https://raw.githubusercontent.com/themsou/PDF4Teachers/master/scripts/mergePDF.sh)
+
 
