@@ -22,26 +22,29 @@ Utilisation du script :
 
   > mergePDF nom_du_fichier_à_créer.pdf
 
-**MacOSX**
+**linux**
 
-Aperçu contient des scripts qui font très bien ça, inutile d'utiliser Ghostscript. Ci-dessous un script qui appelle ces fonctionnalités scriptables de Aperçu. Placer le script (renommer l'extension .txt en .sh) dans un dossier inclus dans la variable d'environnement $PATH. Dans _/usr/local/bin_ par exemple. Personnellement, je préfère me créer dans mon dossier perso un dossier _scripts_ et modifier mon PATH en éditant le fichier caché _.bash_profile_, en y ajoutant la ligne:
+Ghostscript devrait déjà être installé, il ne doit pas y avoir de problème de chemin. Placer le script dans un dossier faisant partie du chemin des exécutables comme _~/bin/_ (le vérifier dans un terminal avec la commande _echo $PATH_). Personnellement, je préfère me créer dans mon dossier perso un dossier _scripts_ et modifier mon PATH en éditant le fichier caché _.bashrc_, en y ajoutant la ligne:
   > export PATH=$PATH:~/scripts
 
-En général il faut ajouter les droits d'exécution au script. Dans le terminal, aller avec la commande cd dans le dossier où se trouve le script (chez moi ~/scripts), puis ajouter les droits avec chmod :
+En général il faut ajouter les droits d'exécution au script. Dans le terminal, aller avec la commande cd dans le dossier où se trouve le script (chez moi _~/scripts_), puis ajouter les droits avec _chmod_ :
   > cd ~/scripts
 
-  > chmod a+x mergePDF.sh
+  > chmod a+x mergePDF_gs.sh
 
 Utilisation :
 Lancer un terminal de commande, naviguer dans le dossier contenant les fichiers à fusionner avec la commande cd.
 lancer le script interactif qui demandera le nom du fichier pdf à créer :
-  > mergePDF
+  > mergePDF_gs
+**MacOSX**
 
-**linux**
+On peut utiliser le même script que Linux (ci-dessous), à condition d'installer Ghostscript (voir tuto [Génération d'une copie PDF à partir d'images](https://github.com/themsou/PDF4Teachers/wiki/Génération-d'une-copie-PDF-à-partir-d'images) )
 
-Ghostscript devrait déjà être installé, il ne doit pas y avoir de problème de chemin. Placer le script dans un dossier faisant partie du chemin des exécutables comme _~/bin/_ (le vérifier dans un terminal avec la commande _echo $PATH_)
+Mais Aperçu contient des scripts qui font ça aussi, sans avoir besoin d'installer Ghostscript. Ci-dessous un script qui appelle ces fonctionnalités scriptables de Aperçu. Placer le script dans un dossier inclus dans la variable d'environnement $PATH. Dans _/usr/local/bin_ par exemple. Personnellement, je préfère me créer dans mon dossier perso un dossier _scripts_ et modifier mon PATH en éditant le fichier caché _.bash_profile_, en y ajoutant la ligne:
+  > export PATH=$PATH:~/scripts
 
-En général il faut ajouter les droits d'exécution au script. Voir procédure ci-dessus dans MacOSX.
+En général il faut ajouter les droits d'exécution au script. Voir procédure ci-dessus dans Linux.
+
 Bonne correction de copies PDF !
 
 Script Windows : [mergePDF.bat](https://raw.githubusercontent.com/themsou/PDF4Teachers/master/scripts/mergePDF.bat) 
