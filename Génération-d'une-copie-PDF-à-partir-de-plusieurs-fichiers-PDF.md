@@ -1,6 +1,7 @@
 Lorsque nous recevons une copie sous la forme de PDF scannés page par page, il est nécessaire de les fusionner pour corriger cette copie avec PDF4Teachers.
 Peut-être PDF4Teachers inclura un jour cette fonctionnalité, mais en attendant, je propose une solution très efficace pour générer un PDF depuis un dossier contenant les fichiers PDF de la copie : pour windows ceci requiert l'installation de Ghostscript. Pour les infos d'installation, voir le sujet [Génération d'une copie PDF à partir d'images](https://github.com/themsou/PDF4Teachers/wiki/Génération-d'une-copie-PDF-à-partir-d'images).
 
+--------------
 **Windows**
 
 Vérification de l'installation de Ghostscript :
@@ -22,7 +23,8 @@ Utilisation du script :
 
   > mergePDF nom_du_fichier_à_créer.pdf
 
-**linux**
+--------------
+**Linux**
 
 Ghostscript devrait déjà être installé, il ne doit pas y avoir de problème de chemin. Placer le script dans un dossier faisant partie du chemin des exécutables comme _~/bin/_ (le vérifier dans un terminal avec la commande _echo $PATH_). Personnellement, je préfère me créer dans mon dossier perso un dossier _scripts_ et modifier mon PATH en éditant le fichier caché _.bashrc_, en y ajoutant la ligne:
   > export PATH=$PATH:~/scripts
@@ -37,6 +39,7 @@ Lancer un terminal de commande, naviguer dans le dossier contenant les fichiers 
 lancer le script interactif qui demandera le nom du fichier pdf à créer :
   > mergePDF_gs
 
+--------------
 **MacOSX**
 
 On peut utiliser le même script que Linux (ci-dessous), à condition d'installer Ghostscript (voir tuto [Génération d'une copie PDF à partir d'images](https://github.com/themsou/PDF4Teachers/wiki/Génération-d'une-copie-PDF-à-partir-d'images) )
