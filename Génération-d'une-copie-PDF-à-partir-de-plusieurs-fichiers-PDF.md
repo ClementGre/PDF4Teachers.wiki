@@ -47,8 +47,8 @@ lancer le script interactif :
 
 Bonne correction de copies PDF !
 
-Script Windows (les 2 scripts sont nécessaires (mais on n'appelle que le premier, qui se charge d'appeler le deuxième), ils sont à placer au même endroit, impérativement dans un dossier du PATH) : [mergePDF.bat](https://raw.githubusercontent.com/themsou/PDF4Teachers/master/scripts/mergePDF.bat) et [mergePDF2.bat](https://raw.githubusercontent.com/themsou/PDF4Teachers/blob/master/scripts/mergePDF2.bat)
+Script Windows (les 2 scripts sont nécessaires (mais on n'appelle que le premier, qui se charge d'appeler le deuxième), ils sont à placer au même endroit, impérativement dans un dossier du PATH) : [mergePDF.bat](https://raw.githubusercontent.com/themsou/PDF4Teachers/master/scripts/mergePDF.bat) et [mergePDF2.bat](https://raw.githubusercontent.com/themsou/PDF4Teachers/master/scripts/mergePDF2.bat)
 
-Script MacOSX : [mergePDF.sh](https://github.com/themsou/PDF4Teachers/blob/master/scripts/mergePDF.sh)
+Script MacOSX : [mergePDF.sh](https://raw.githubusercontent.com/themsou/PDF4Teachers/master/scripts/mergePDF.sh)
 
 Script Linux : A venir...
