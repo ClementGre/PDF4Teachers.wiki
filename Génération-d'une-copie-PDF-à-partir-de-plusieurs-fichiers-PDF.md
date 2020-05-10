@@ -5,7 +5,12 @@ Peut-être PDF4Teachers inclura un jour cette fonctionnalité, mais en attendant
 
 Vérification de l'installation de Ghostscript :
 Il est nécessaire de combiner l'utilisation de 2 fichiers scripts .bat pour réaliser cette tâche avec Ghostscript.
-Lancer un terminal de commande windows (cmd), et avec la commande path vérifier que le chemin de Ghostscript y apparait (normalement C:\program files\gs\gs9.xx\bin ). Si ce n'est pas le cas, il est utile d'aller modifier la variable d'environnement PATH de windows dans Panneau de configuration -> système -> paramètres systèmes avancés -> variables d'environnement. Sélectionner path, cliquer sur modifier, puis nouveau et saisir le chemin de Ghostscript. L'autre possibilité est de modifier les scripts fournis ci-dessous en remplaçant gswin64c par l'ensemble du chemin (en ce moment "c:\program files\gs\gs9.52\bin\gswin64c")
+Lancer un terminal de commande windows (cmd), et avec la commande path : 
+  > path
+
+vérifier que le chemin de Ghostscript y apparait (normalement C:\program files\gs\gs9.xx\bin )
+
+Ce n'est en général pas le cas, il faut donc aller modifier la variable d'environnement PATH de windows dans Panneau de configuration -> système -> paramètres systèmes avancés -> variables d'environnement. Dans la fenêtre du bas variables système (Sélectionner _path_, cliquer sur _modifier_, puis _nouveau_ et saisir le chemin de Ghostscript. L'autre possibilité est de modifier les scripts fournis ci-dessous en remplaçant gswin64c par l'ensemble du chemin (en ce moment "c:\program files\gs\gs9.52\bin\gswin64c")
 
 Utilisation des scripts :
 - placer les scripts dans un dossier faisant partie des chemins de la variable d'environnement path (par exemple un sous-dossier scripts dans le dossier perso, mais il faut alors ajouter ce chemin dans path comme ci-dessus)
