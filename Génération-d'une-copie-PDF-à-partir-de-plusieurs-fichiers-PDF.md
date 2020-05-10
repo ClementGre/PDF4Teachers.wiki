@@ -52,7 +52,8 @@ En général il faut ajouter les droits d'exécution au script. Voir procédure 
 Utilisation :
 Lancer un terminal de commande, naviguer dans le dossier contenant les fichiers à fusionner avec la commande cd.
 lancer le script interactif qui demandera le nom du fichier pdf à créer :
-  > mergePDF_gs
+  > mergePDF
+
 --------------
 **Bonne correction de copies PDF !**
 
