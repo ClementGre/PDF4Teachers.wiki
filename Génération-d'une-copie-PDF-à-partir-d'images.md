@@ -44,7 +44,7 @@ Dossier_DS_du groupe_G1
 
    -> ….
 
-Sous Windows, je propose de copier ce script dans le dossier C:\Windows, pour qu'il soit dans le PATH (chemin de recherche des exécutables), ou bien dans un dossier perso mais il faut alors modifier le PATH système, voir [ce tuto](https://github.com/themsou/PDF4Teachers/wiki/Génération-d'une-copie-PDF-à-partir-de-plusieurs-fichiers-PDF). Sous OSX et Linux, pour qu'il soit dans le PATH, placez le dans /usr/local/bin par exemple. Personnellement, je préfère me créer dans mon dossier perso un dossier scripts et modifier mon PATH en éditant le fichier caché .bash_profile, en y ajoutant la ligne:
+Sous Windows, je propose de copier ce script dans le dossier C:\Windows, pour qu'il soit dans le PATH (chemin de recherche des exécutables), ou bien dans un dossier perso mais il faut alors modifier le PATH système, voir [ce tuto](https://github.com/themsou/PDF4Teachers/wiki/Génération-d'une-copie-PDF-à-partir-de-plusieurs-fichiers-PDF). Sous OSX et Linux, pour qu'il soit dans le PATH, placez le dans /usr/local/bin par exemple. Personnellement, je préfère me créer dans mon dossier perso un dossier scripts et modifier mon PATH en éditant le fichier caché .bash_profile ou .bashrc, en y ajoutant la ligne:
 export PATH=$PATH:~/scripts
 
 Bonne génération automatisée de PDFs !
