@@ -50,6 +50,7 @@ export PATH=$PATH:~/scripts
 Bonne génération automatisée de PDFs !
 
 script windows : [img2pdf_lot.bat](https://github.com/themsou/PDF4Teachers/blob/master/scripts/img2pdf_lot.bat)
-script windows pour des images png : [png2pdf.bat](https://github.com/themsou/PDF4Teachers/blob/master/scripts/png2pdf_lot.bat)
+script windows uniquement pour des images png (moins de messages d'erreur qui saturent l'écran) : [png2pdf_lot.bat](https://github.com/themsou/PDF4Teachers/blob/master/scripts/png2pdf_lot.bat)
+script windows uniquement pour des images jpeg (moins de messages d'erreur qui saturent l'écran) : [jpg2pdf_lot.bat](https://github.com/themsou/PDF4Teachers/blob/master/scripts/jpg2pdf_lot.bat)
 
 script Linux / OSX : A venir...
